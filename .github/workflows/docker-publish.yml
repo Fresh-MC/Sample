@@ -33,4 +33,4 @@ jobs:
           context: .
           file: ./Dockerfile
           push: true
-          tags: ${{ secrets.DOCKERHUB_USERNAME }}/student-management:latest
+          tags: ${{ secrets.DOCKERHUB_USERNAME }}/test:latest
